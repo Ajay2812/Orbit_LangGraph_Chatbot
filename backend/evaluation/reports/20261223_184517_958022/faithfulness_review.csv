@@ -1,0 +1,197 @@
+﻿id,answer,retrieval_evidence,supported_claims,total_claims
+Q03,"[orbit_benchmark.pdf, page 1]
+
+ANSWER: LUMEN-417","[orbit_benchmark.pdf, page 1]
+Orbit benchmark fictional project AURORA. Its reference code is LUMEN-417. Its capacity is 240 units.
+
+[orbit_benchmark.pdf, page 10]
+Orbit benchmark fictional project JUNIPER. Its reference code is PINE-483. Its capacity is 1200 units.
+
+[orbit_benchmark.pdf, page 9]
+Orbit benchmark fictional project IRIS. Its reference code is PETAL-716. Its capacity is 1080 units.
+
+[orbit_benchmark.pdf, page 6]
+Orbit benchmark fictional project FJORD. Its reference code is GLACIER-108. Its capacity is 720 units.
+
+[orbit_benchmark.pdf, page 2]
+Orbit benchmark fictional project BIRCH. Its reference code is CEDAR-852. Its capacity is 360 units.",,
+Q05,"[orbit_benchmark.pdf, page 1]
+
+ANSWER: 60 units","[orbit_benchmark.pdf, page 1]
+Orbit benchmark fictional project AURORA. Its reference code is LUMEN-417. Its capacity is 240 units.
+
+[orbit_benchmark.pdf, page 5]
+Orbit benchmark fictional project EMBER. Its reference code is FLINT-935. Its capacity is 640 units.
+
+[orbit_benchmark.pdf, page 6]
+Orbit benchmark fictional project FJORD. Its reference code is GLACIER-108. Its capacity is 720 units.
+
+[orbit_benchmark.pdf, page 3]
+Orbit benchmark fictional project CIRRUS. Its reference code is Nimbus-639. Its capacity is 480 units.
+
+[orbit_benchmark.pdf, page 10]
+Orbit benchmark fictional project JUNIPER. Its reference code is PINE-483. Its capacity is 1200 units.",,
+Q09,"According to the uploaded benchmark PDF, the reference code of fictional project BIRCH is CEDAR-852.
+
+[orbit_benchmark.pdf, page 2]
+
+ANSWER: CEDAR-852","[orbit_benchmark.pdf, page 2]
+Orbit benchmark fictional project BIRCH. Its reference code is CEDAR-852. Its capacity is 360 units.
+
+[orbit_benchmark.pdf, page 10]
+Orbit benchmark fictional project JUNIPER. Its reference code is PINE-483. Its capacity is 1200 units.
+
+[orbit_benchmark.pdf, page 6]
+Orbit benchmark fictional project FJORD. Its reference code is GLACIER-108. Its capacity is 720 units.
+
+[orbit_benchmark.pdf, page 7]
+Orbit benchmark fictional project GROVE. Its reference code is MAPLE-564. Its capacity is 840 units.",,
+Q11,"[orbit_benchmark.pdf, page 2]
+
+ANSWER: 90 units","[orbit_benchmark.pdf, page 2]
+Orbit benchmark fictional project BIRCH. Its reference code is CEDAR-852. Its capacity is 360 units.
+
+[orbit_benchmark.pdf, page 10]
+Orbit benchmark fictional project JUNIPER. Its reference code is PINE-483. Its capacity is 1200 units.
+
+[orbit_benchmark.pdf, page 7]
+Orbit benchmark fictional project GROVE. Its reference code is MAPLE-564. Its capacity is 840 units.
+
+[orbit_benchmark.pdf, page 5]
+Orbit benchmark fictional project EMBER. Its reference code is FLINT-935. Its capacity is 640 units.
+
+[orbit_benchmark.pdf, page 6]
+Orbit benchmark fictional project FJORD. Its reference code is GLACIER-108. Its capacity is 720 units.",,
+Q15,"According to the benchmark PDF, the reference code of fictional project CIRRUS is Nimbus-639 [orbit_benchmark.pdf, page 3].
+
+ANSWER: Nimbus-639","[orbit_benchmark.pdf, page 3]
+Orbit benchmark fictional project CIRRUS. Its reference code is Nimbus-639. Its capacity is 480 units.
+
+[orbit_benchmark.pdf, page 9]
+Orbit benchmark fictional project IRIS. Its reference code is PETAL-716. Its capacity is 1080 units.
+
+[orbit_benchmark.pdf, page 2]
+Orbit benchmark fictional project BIRCH. Its reference code is CEDAR-852. Its capacity is 360 units.
+
+[orbit_benchmark.pdf, page 7]
+Orbit benchmark fictional project GROVE. Its reference code is MAPLE-564. Its capacity is 840 units.
+
+[orbit_benchmark.pdf, page 10]
+Orbit benchmark fictional project JUNIPER. Its reference code is PINE-483. Its capacity is 1200 units.",,
+Q17,"[orbit_benchmark.pdf, page 3]
+
+ANSWER: 120","[orbit_benchmark.pdf, page 3]
+Orbit benchmark fictional project CIRRUS. Its reference code is Nimbus-639. Its capacity is 480 units.
+
+[orbit_benchmark.pdf, page 5]
+Orbit benchmark fictional project EMBER. Its reference code is FLINT-935. Its capacity is 640 units.
+
+[orbit_benchmark.pdf, page 9]
+Orbit benchmark fictional project IRIS. Its reference code is PETAL-716. Its capacity is 1080 units.
+
+[orbit_benchmark.pdf, page 2]
+Orbit benchmark fictional project BIRCH. Its reference code is CEDAR-852. Its capacity is 360 units.
+
+[orbit_benchmark.pdf, page 7]
+Orbit benchmark fictional project GROVE. Its reference code is MAPLE-564. Its capacity is 840 units.",,
+Q21,"According to the uploaded benchmark PDF, the reference code of fictional project DELTA is Quartz-271 [orbit_benchmark.pdf, page 4].
+
+ANSWER: Quartz-271","[orbit_benchmark.pdf, page 4]
+Orbit benchmark fictional project DELTA. Its reference code is Quartz-271. Its capacity is 560 units.",,
+Q23,"[orbit_benchmark.pdf, page 4]
+
+ANSWER: 140","[orbit_benchmark.pdf, page 4]
+Orbit benchmark fictional project DELTA. Its reference code is Quartz-271. Its capacity is 560 units.
+
+[orbit_benchmark.pdf, page 3]
+Orbit benchmark fictional project CIRRUS. Its reference code is Nimbus-639. Its capacity is 480 units.
+
+[orbit_benchmark.pdf, page 5]
+Orbit benchmark fictional project EMBER. Its reference code is FLINT-935. Its capacity is 640 units.
+
+[orbit_benchmark.pdf, page 8]
+Orbit benchmark fictional project HARBOR. Its reference code is ANCHOR-392. Its capacity is 960 units.
+
+[orbit_benchmark.pdf, page 7]
+Orbit benchmark fictional project GROVE. Its reference code is MAPLE-564. Its capacity is 840 units.",,
+Q27,"According to the uploaded benchmark PDF, the reference code of fictional project EMBER is FLINT-935 [orbit_benchmark.pdf, page 5].
+
+ANSWER: FLINT-935
+[orbit_benchmark.pdf, page 5]","[orbit_benchmark.pdf, page 5]
+Orbit benchmark fictional project EMBER. Its reference code is FLINT-935. Its capacity is 640 units.",,
+Q32,"[orbit_benchmark.pdf, page 6]
+
+ANSWER: GLACIER-108","[orbit_benchmark.pdf, page 6]
+Orbit benchmark fictional project FJORD. Its reference code is GLACIER-108. Its capacity is 720 units.
+
+[orbit_benchmark.pdf, page 2]
+Orbit benchmark fictional project BIRCH. Its reference code is CEDAR-852. Its capacity is 360 units.
+
+[orbit_benchmark.pdf, page 1]
+Orbit benchmark fictional project AURORA. Its reference code is LUMEN-417. Its capacity is 240 units.
+
+[orbit_benchmark.pdf, page 8]
+Orbit benchmark fictional project HARBOR. Its reference code is ANCHOR-392. Its capacity is 960 units.
+
+[orbit_benchmark.pdf, page 5]
+Orbit benchmark fictional project EMBER. Its reference code is FLINT-935. Its capacity is 640 units.",,
+Q34,"According to the benchmark PDF, the reference code of fictional project GROVE is MAPLE-564.
+
+[orbit_benchmark.pdf, page 7]
+
+ANSWER: MAPLE-564","[orbit_benchmark.pdf, page 7]
+Orbit benchmark fictional project GROVE. Its reference code is MAPLE-564. Its capacity is 840 units.
+
+[orbit_benchmark.pdf, page 10]
+Orbit benchmark fictional project JUNIPER. Its reference code is PINE-483. Its capacity is 1200 units.
+
+[orbit_benchmark.pdf, page 4]
+Orbit benchmark fictional project DELTA. Its reference code is Quartz-271. Its capacity is 560 units.",,
+Q36,"[orbit_benchmark.pdf, page 8]
+
+ANSWER: ANCHOR-392","[orbit_benchmark.pdf, page 8]
+Orbit benchmark fictional project HARBOR. Its reference code is ANCHOR-392. Its capacity is 960 units.
+
+[orbit_benchmark.pdf, page 10]
+Orbit benchmark fictional project JUNIPER. Its reference code is PINE-483. Its capacity is 1200 units.
+
+[orbit_benchmark.pdf, page 9]
+Orbit benchmark fictional project IRIS. Its reference code is PETAL-716. Its capacity is 1080 units.
+
+[orbit_benchmark.pdf, page 7]
+Orbit benchmark fictional project GROVE. Its reference code is MAPLE-564. Its capacity is 840 units.
+
+[orbit_benchmark.pdf, page 4]
+Orbit benchmark fictional project DELTA. Its reference code is Quartz-271. Its capacity is 560 units.",,
+Q38,"[orbit_benchmark.pdf, page 9]
+
+ANSWER: PETAL-716","[orbit_benchmark.pdf, page 9]
+Orbit benchmark fictional project IRIS. Its reference code is PETAL-716. Its capacity is 1080 units.
+
+[orbit_benchmark.pdf, page 3]
+Orbit benchmark fictional project CIRRUS. Its reference code is Nimbus-639. Its capacity is 480 units.
+
+[orbit_benchmark.pdf, page 1]
+Orbit benchmark fictional project AURORA. Its reference code is LUMEN-417. Its capacity is 240 units.
+
+[orbit_benchmark.pdf, page 10]
+Orbit benchmark fictional project JUNIPER. Its reference code is PINE-483. Its capacity is 1200 units.
+
+[orbit_benchmark.pdf, page 2]
+Orbit benchmark fictional project BIRCH. Its reference code is CEDAR-852. Its capacity is 360 units.",,
+Q40,"[orbit_benchmark.pdf, page 10]
+
+ANSWER: PINE-483","[orbit_benchmark.pdf, page 10]
+Orbit benchmark fictional project JUNIPER. Its reference code is PINE-483. Its capacity is 1200 units.
+
+[orbit_benchmark.pdf, page 2]
+Orbit benchmark fictional project BIRCH. Its reference code is CEDAR-852. Its capacity is 360 units.
+
+[orbit_benchmark.pdf, page 1]
+Orbit benchmark fictional project AURORA. Its reference code is LUMEN-417. Its capacity is 240 units.
+
+[orbit_benchmark.pdf, page 5]
+Orbit benchmark fictional project EMBER. Its reference code is FLINT-935. Its capacity is 640 units.
+
+[orbit_benchmark.pdf, page 4]
+Orbit benchmark fictional project DELTA. Its reference code is Quartz-271. Its capacity is 560 units.",,

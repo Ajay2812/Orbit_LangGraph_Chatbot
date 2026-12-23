@@ -1,0 +1,90 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "embedding_mode": "semantic",
+  "planned": 40,
+  "attempted": 40,
+  "completed": 39,
+  "category_counts": {
+    "general": 5,
+    "calculator": 10,
+    "pdf": 10,
+    "web": 5,
+    "multi": 5,
+    "memory": 5
+  },
+  "metrics": {
+    "answer_accuracy": {
+      "percent": 97.5,
+      "passed": 39,
+      "total": 40
+    },
+    "tool_selection_accuracy": {
+      "percent": 97.5,
+      "passed": 39,
+      "total": 40
+    },
+    "required_tool_execution_rate": {
+      "percent": 90.0,
+      "passed": 27,
+      "total": 30
+    },
+    "end_to_end_recall_at_5": {
+      "percent": 100.0,
+      "passed": 14,
+      "total": 14
+    },
+    "pdf_citation_accuracy": {
+      "percent": 100.0,
+      "passed": 14,
+      "total": 14
+    },
+    "grounded_pdf_answer_rate": {
+      "percent": 100.0,
+      "passed": 14,
+      "total": 14
+    },
+    "web_source_match_rate": {
+      "percent": 66.67,
+      "passed": 4,
+      "total": 6
+    },
+    "multi_tool_success_rate": {
+      "percent": 100.0,
+      "passed": 5,
+      "total": 5
+    },
+    "memory_accuracy": {
+      "percent": 100.0,
+      "passed": 5,
+      "total": 5
+    },
+    "request_completion_rate": {
+      "percent": 97.5,
+      "passed": 39,
+      "total": 40
+    },
+    "recall_at_5_when_retrieval_executed": {
+      "percent": 100.0,
+      "passed": 14,
+      "total": 14
+    }
+  },
+  "latency_completed_requests": {
+    "elapsed_seconds": {
+      "mean_seconds": 8.569,
+      "median_seconds": 8.157,
+      "n": 39
+    },
+    "first_visible_token_seconds": {
+      "mean_seconds": 8.332,
+      "median_seconds": 8.012,
+      "n": 39
+    },
+    "first_final_token_seconds": {
+      "mean_seconds": 8.332,
+      "median_seconds": 8.012,
+      "n": 39
+    }
+  },
+  "notes": "Exact/normalized short-answer grading; manually review borderline cases. Failures count as incorrect in attempted denominators. PDF recall uses first actual query and one uniquely relevant page/chunk. Timing is in-process server-side, not browser or network latency."
+}

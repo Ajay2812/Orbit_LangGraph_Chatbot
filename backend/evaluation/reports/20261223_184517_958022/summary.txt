@@ -1,0 +1,16 @@
+Orbit live evaluation | gemini-3.5-flash-lite | semantic
+Planned 40 | Attempted 40 | Completed 39
+answer_accuracy: 97.5% (39/40)
+tool_selection_accuracy: 97.5% (39/40)
+required_tool_execution_rate: 90.0% (27/30)
+end_to_end_recall_at_5: 100.0% (14/14)
+pdf_citation_accuracy: 100.0% (14/14)
+grounded_pdf_answer_rate: 100.0% (14/14)
+web_source_match_rate: 66.67% (4/6)
+multi_tool_success_rate: 100.0% (5/5)
+memory_accuracy: 100.0% (5/5)
+request_completion_rate: 97.5% (39/40)
+recall_at_5_when_retrieval_executed: 100.0% (14/14)
+elapsed_seconds: mean 8.569 s; median 8.157 s (n=39)
+first_visible_token_seconds: mean 8.332 s; median 8.012 s (n=39)
+first_final_token_seconds: mean 8.332 s; median 8.012 s (n=39)
